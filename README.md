@@ -8,8 +8,7 @@ To respect user privacy and follow ethical disclosure standards, **no exploit co
 
 | Date | Title | Severity | Status |
 | :--- | :--- | :--- | :--- |
-| 2026-12 | [G.C.E. (A/L) 2026 Results Portal: Automated Enumeration & Unencrypted PII Exposure](./2026-12-al-exam-results-portal/advisory.md
-) | High (PII Exposure) | Mitigated |
+| 2026-12 | [G.C.E. (A/L) 2026 Results Portal: Automated Enumeration & Unencrypted PII Exposure](./2026-12-al-exam-results-portal/advisory.md) | High (PII Exposure) | Mitigated |
 
 ## Disclosure Approach
 - **Passive Observation:** Findings are documented based on observable system behavior and security misconfigurations.
